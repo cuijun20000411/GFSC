@@ -1,0 +1,4 @@
+pollutant,head,parameters,epochs_median,epochs_min,epochs_max,seconds_median
+no2,Background,1299115,81.0,67,102,219.707
+o3,Field,2111153,76.0,66,104,264.368
+pm25,Regional,2110944,72.0,66,87,243.846

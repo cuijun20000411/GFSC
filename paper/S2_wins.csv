@@ -1,0 +1,4 @@
+pollutant,fold_wins,fold_count,station_wins,station_count,median_site_difference,time_idx_wins,time_idx_count
+no2,3,5,32,55,0.02342773079523308,66,108
+o3,4,5,36,55,0.08485763608444108,81,108
+pm25,2,5,30,55,0.1181288898705306,55,108
