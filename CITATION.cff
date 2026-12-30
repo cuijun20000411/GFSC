@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite the software and the corresponding paper when available."
+title: "GFSC — Reconstructing air pollutant concentration fields at a single time from sparse monitoring data"
+type: software
+authors:
+  - family-names: Cui
+    given-names: Jun
+  - family-names: Li
+    given-names: Lingfang
+  - family-names: Hu
+    given-names: Weijian
+  - family-names: Han
+    given-names: Ke
+license: MIT
+keywords:
+  - air quality
+  - spatial reconstruction
+  - sparse monitoring
+  - environmental covariates
